@@ -3,6 +3,10 @@
     "name": "weatherBeMe",
     "slug": "weatherBeMe",
     "version": "1.0.0",
+    "updates": {
+      "enabled": false,
+      "checkAutomatically": "ON_LOAD"
+    },
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "weatherbeme",
